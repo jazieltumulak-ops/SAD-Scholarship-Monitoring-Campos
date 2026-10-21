@@ -13,10 +13,10 @@ import {
 // =========================================================
 
 const SUPABASE_URL =
-    "https://reillijwbxrlrfjyjfhs.supabase.co";
+    "https://yiohnhyxnkhqclskwxri.supabase.co";
 
 const SUPABASE_PUBLISHABLE_KEY =
-    "sb_publishable_BL47lzBHEh4yXemBMwknUQ_VVO28mhv";
+    "sb_publishable_39unQ2epv8mjFw_qijDm5g_B-Hef-eZ";
 
 
 // =========================================================
